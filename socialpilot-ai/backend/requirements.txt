@@ -1,0 +1,55 @@
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+alembic==1.14.0
+pgvector==0.3.6
+
+# Data validation
+pydantic==2.10.2
+pydantic-settings==2.6.1
+email-validator==2.2.0
+
+# Authentication & Cryptography
+pyjwt==2.10.1
+argon2-cffi==23.1.0
+cryptography==44.0.0
+
+# Background tasks
+celery[redis]==5.4.0
+redis==5.2.1
+
+# Rate limiting
+slowapi==0.1.9
+
+# Logging
+structlog==24.4.0
+python-json-logger==2.0.7
+
+# HTTP client (for social integrations & tests)
+httpx==0.28.1
+
+# Utilities
+python-slugify==8.0.4
+python-dateutil==2.9.0
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+aiosqlite==0.20.0
+
+# Linting, formatting, and type checking
+ruff==0.8.2
+mypy==1.13.0
+
+# AI, LangGraph & Document Extraction (Milestone 4)
+langgraph==0.2.55
+langchain-core==0.3.21
+pypdf==5.1.0
+python-docx==1.1.2
